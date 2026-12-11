@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Krishi 👋
 
-<!--
-**krishishah25/krishishah25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science Engineering undergraduate interested in **Cybersecurity and Digital Forensics**.
 
-Here are some ideas to get you started:
+### About Me
+- 🌱 Currently learning Python and cybersecurity fundamentals.
+- 🔍 Interested in digital investigations and security analysis.
+- 💻 Familiar with C, C++ and Python.
+- 🎯 Looking to gain practical experience through projects and internships.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills
+- Programming: C, C++, Python
+- Interests: Cybersecurity, Digital Forensics
+
+### Projects
+- **PackSure AI** – Smart India Hackathon 2026 team project.
+- **Silent Voice** – Academic design-thinking project focused on sign-language-to-speech conversion.
+
+---
+*Always learning, building and exploring.*
+
